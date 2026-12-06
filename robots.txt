@@ -1,3 +1,3 @@
 User-agent: *
 
-Sitemap: https://marcjourdan.netlify.app/sitemap.xml
+Sitemap: https://marcjourdan.github.io/sitemap.xml
